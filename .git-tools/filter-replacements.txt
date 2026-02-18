@@ -1,0 +1,4 @@
+# Replace Stripe-like live keys anywhere they appear.
+regex:sk_live_[0-9A-Za-z]+==>REDACTED
+# Also handle the whole line if needed.
+regex:API_KEY=sk_live_[0-9A-Za-z]+==>API_KEY=REDACTED
