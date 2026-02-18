@@ -13,5 +13,5 @@
 - Introduced by: `refactor: Update todo list with progress` (current hash: `d6bbc4e`).
 
 ## 3) Commit containing sensitive information
-- Problem: `secrets.txt` contained a hardcoded live-looking API key (`sk_live_...`).
-- Introduced by: `feat: Add configuration file` (current hash: `63a26d1`).
+- Problem: `secrets.txt` contained a hardcoded API key value.
+- Introduced by: `feat: Add configuration file` (current hash: `4ccbc5a`).
